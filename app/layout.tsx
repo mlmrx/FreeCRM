@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import PwaLifecycle from './pwa-lifecycle';
 import I18nProvider from './i18n-provider';
@@ -50,7 +51,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-US">
-      <body><I18nProvider>{children}<PwaLifecycle /></I18nProvider></body>
+      <body><I18nProvider>{children}<PwaLifecycle /></I18nProvider><Analytics /></body>
     </html>
   );
 }
